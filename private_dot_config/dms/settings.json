@@ -226,11 +226,12 @@
       "rightWidgets": [
         {
           "id": "music",
-          "enabled": true,
+          "enabled": false,
           "overflowMode": "section",
           "mediaStyle": "controls",
           "mediaAdaptiveWidthEnabled": true,
-          "mediaShowLyrics": false
+          "mediaShowLyrics": false,
+          "mediaSize": 3
         },
         {
           "id": "privacyIndicator",
@@ -378,7 +379,7 @@
         },
         {
           "id": "privacy",
-          "enabled": true
+          "enabled": false
         },
         {
           "id": "tray",
